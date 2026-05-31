@@ -27,6 +27,7 @@ SECRET_KEY = 'django-insecure-0wzh41@a4a=es&d@&iix-np40z35oun#lu@ah-4mjgy0o3-k&2
 DEBUG = False
 
 ALLOWED_HOSTS = ['*']
+CSRF_TRUSTED_ORIGINS = ['https://web-production-1dbab.up.railway.app']
 
 
 # Application definition
